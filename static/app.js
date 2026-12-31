@@ -28,7 +28,7 @@ if(tg){const W=['Her CPR card had run out that day. Upload the new one if she ha
  $('#tg-h').textContent=m.length?'Not ready':'Ready to bill';$('#tg-p').textContent=!m.length?'All five checks are done. It goes on the list for your biller.':m.length===1?W[m[0]]:m.length+' checks are missing: '+m.map(i=>C[i].toLowerCase()).join(', ').replace(/, ([^,]*)$/,' and $1')+'.'})}
 // kinds of care
 const kt=$$('.ktabs [role=tab]');
-if(kt.length){const L={home:['/maine','For group homes and IDD services'],visit:['/home-care','For home care and personal care'],child:['/foster-care','For foster care']};
+if(kt.length){const L={home:['/careforce-demo/maine/','For group homes and IDD services'],visit:['/careforce-demo/home-care/','For home care and personal care'],child:['/careforce-demo/foster-care/','For foster care']};
  const pick=b=>{kt.forEach(x=>{x.setAttribute('aria-selected',x===b);x.tabIndex=x===b?0:-1});$$('.kshow>div').forEach(d=>d.hidden=d.dataset.p!==b.dataset.k);const a=$('.klink a');a.href=L[b.dataset.k][0];a.textContent=L[b.dataset.k][1]};
  kt.forEach((b,i)=>{b.onclick=()=>pick(b);b.onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();const n=kt[(i+d+kt.length)%kt.length];n.focus();pick(n)}}})}
 // demo form: nothing leaves this page

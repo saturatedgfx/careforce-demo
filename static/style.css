@@ -1,5 +1,5 @@
-@font-face{font-family:Figtree;src:url(/static/fonts/figtree-latin-ext.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
-@font-face{font-family:Figtree;src:url(/static/fonts/figtree-latin.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:Figtree;src:url(/careforce-demo/static/fonts/figtree-latin-ext.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+@font-face{font-family:Figtree;src:url(/careforce-demo/static/fonts/figtree-latin.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122}
 :root{--ink:#0b2421;--text:#33504b;--deep:#12403a;--brand:#17735f;--mint:#d9efe7;--mist:#f1f7f5;--bg:#fff;--paper:#fff;--line:#d5e2de;--track:#d3e0dc;--sand:#f7c948;--sand-soft:#fdf0c4;--ember:#e85d3f;--ember-text:#b23a1f;--ember-soft:#fde6df;--amber-text:#7a5200;--link:#12403a;
 --shadow:0 1px 0 rgba(11,36,33,.05),0 18px 40px -24px rgba(11,36,33,.35);color-scheme:light}
 .dark{--ink:#eef6f3;--text:#b3c9c3;--deep:#bfe6d9;--brand:#35a98d;--mint:#17423a;--mist:#0f2825;--bg:#0b1f1c;--paper:#122e2a;--line:#264641;--track:#2c4b46;--sand-soft:#4a3d12;--ember:#f0755a;--ember-text:#ff9c84;--ember-soft:#4a241b;--amber-text:#f5d477;--link:#bfe6d9;--shadow:none;color-scheme:dark}
